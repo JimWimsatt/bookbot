@@ -11,10 +11,7 @@ def get_book_text(path: str) -> str:
     with open(path) as f:
         return f.read()
 
-def get_book_wc(book_text: str) -> int:
-    word_count = book_text.split()
-    words = len(word_count)
-    return words
+from stats import get_book_wc
 
 
 main()
